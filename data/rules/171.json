@@ -1,0 +1,68 @@
+{
+ "url": "https://www.kylottery.com/export/kylmod/galleries/documents/KYLottery_ScratchOffRules/171-Instant-Jackpot-WEB-Rules.pdf",
+ "fetched_at": 1796306898.1164737,
+ "sha256": "61a97174e0aa3d678852538188d80ec1964037f96be34b8d2465f05e638646c4",
+ "parsed": {
+  "tickets": 2400000,
+  "tiers": [
+   {
+    "prize": 150000,
+    "winners": 2,
+    "odds": 1200000
+   },
+   {
+    "prize": 10000,
+    "winners": 5,
+    "odds": 480000
+   },
+   {
+    "prize": 5000,
+    "winners": 30,
+    "odds": 80000
+   },
+   {
+    "prize": 1000,
+    "winners": 400,
+    "odds": 6000
+   },
+   {
+    "prize": 500,
+    "winners": 1700,
+    "odds": 1411.76
+   },
+   {
+    "prize": 200,
+    "winners": 15800,
+    "odds": 151.9
+   },
+   {
+    "prize": 100,
+    "winners": 31400,
+    "odds": 76.43
+   },
+   {
+    "prize": 50,
+    "winners": 6200,
+    "odds": 387.1
+   },
+   {
+    "prize": 25,
+    "winners": 120000,
+    "odds": 20
+   },
+   {
+    "prize": 15,
+    "winners": 200000,
+    "odds": 12
+   },
+   {
+    "prize": 10,
+    "winners": 280000,
+    "odds": 8.57
+   }
+  ],
+  "fund": null,
+  "payout_pct": null,
+  "total_odds": 3.66
+ }
+}

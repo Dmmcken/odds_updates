@@ -1,0 +1,53 @@
+{
+ "url": "https://www.kylottery.com/export/kylmod/galleries/documents/KYLottery_ScratchOffRules/172-Scarlet-7s-WEB-rules.pdf",
+ "fetched_at": 1796306902.1874707,
+ "sha256": "5d5b6d2616e826bebf47a847200fb53c55db4be12bdbc4ffe31b45bdd073e7c9",
+ "parsed": {
+  "tickets": 1440000,
+  "tiers": [
+   {
+    "prize": 777000,
+    "winners": 2,
+    "odds": 720000
+   },
+   {
+    "prize": 7000,
+    "winners": 90,
+    "odds": 16000
+   },
+   {
+    "prize": 700,
+    "winners": 3000,
+    "odds": 480
+   },
+   {
+    "prize": 250,
+    "winners": 10980,
+    "odds": 131.15
+   },
+   {
+    "prize": 100,
+    "winners": 36024,
+    "odds": 39.97
+   },
+   {
+    "prize": 70,
+    "winners": 40800,
+    "odds": 35.29
+   },
+   {
+    "prize": 40,
+    "winners": 96000,
+    "odds": 15
+   },
+   {
+    "prize": 20,
+    "winners": 192000,
+    "odds": 7.5
+   }
+  ],
+  "fund": null,
+  "payout_pct": null,
+  "total_odds": 3.8
+ }
+}

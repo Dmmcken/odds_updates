@@ -1,0 +1,63 @@
+{
+ "url": "https://www.kylottery.com/export/kylmod/galleries/documents/KYLottery_ScratchOffRules/162-Super-Cash-Bonus-Wheel-WEB-rules.pdf",
+ "fetched_at": 1796306904.1283236,
+ "sha256": "c20444ae2ef6f5df8f45a1d2c6d98a9912d94e17d88c27892e8025ea3c0bdfdb",
+ "parsed": {
+  "tickets": 4320000,
+  "tiers": [
+   {
+    "prize": 500,
+    "winners": 684,
+    "odds": 6315.79
+   },
+   {
+    "prize": 300,
+    "winners": 720,
+    "odds": 6000
+   },
+   {
+    "prize": 200,
+    "winners": 1260,
+    "odds": 3428.57
+   },
+   {
+    "prize": 100,
+    "winners": 3600,
+    "odds": 1200
+   },
+   {
+    "prize": 50,
+    "winners": 24120,
+    "odds": 179.1
+   },
+   {
+    "prize": 30,
+    "winners": 36000,
+    "odds": 120
+   },
+   {
+    "prize": 20,
+    "winners": 172800,
+    "odds": 25
+   },
+   {
+    "prize": 15,
+    "winners": 172800,
+    "odds": 25
+   },
+   {
+    "prize": 10,
+    "winners": 388800,
+    "odds": 11.11
+   },
+   {
+    "prize": 5,
+    "winners": 345600,
+    "odds": 12.5
+   }
+  ],
+  "fund": null,
+  "payout_pct": null,
+  "total_odds": 3.77
+ }
+}
