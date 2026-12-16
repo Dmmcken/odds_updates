@@ -1,4 +1,4 @@
-KY scratch-offs: prizes as of 12/14/2026 (estimates, from claimed-prize data)
+KY scratch-offs: prizes as of 12/15/2026 (estimates, from claimed-prize data)
 
 Best estimated return per $1:
 1. $750,000 Extravaganza #139 ($20): 89.0¢ back per $1 (orig 73.5¢), 14% left, top prizes 1/2
@@ -8,7 +8,7 @@ Best estimated return per $1:
 5. $200,000 Lion's Share #115 ($10): 74.4¢ back per $1 (orig 71.5¢), 56% left, top prizes 4/4
 
 Most improved vs. launch payout:
-- $750,000 Extravaganza #139: +15.4¢ (89.0¢ now)
+- $750,000 Extravaganza #139: +15.5¢ (89.0¢ now)
 - Mega Cash #997: +10.4¢ (83.8¢ now)
 - $200,000 Lion's Share #115: +2.9¢ (74.4¢ now)
 
